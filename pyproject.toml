@@ -1,0 +1,9 @@
+[project]
+name = "blog-series-template"
+version = "0.1.0"
+description = "Build pipeline for AI-assisted technical blog series"
+requires-python = ">=3.11"
+dependencies = [
+    "markdown>=3.10",
+    "playwright>=1.58",
+]

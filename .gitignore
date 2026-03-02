@@ -1,0 +1,28 @@
+# Build output
+dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.python-version
+
+# IDE and editor
+.idea/
+.vscode/
+.obsidian/
+
+# AI tool private configs
+.claude/
+.taskmaster/
+.mcp.json
+.gemini/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+.env.d/
+
+# OS
+.DS_Store
